@@ -1,6 +1,6 @@
 
 <p align="center">
-  <a href="https://computing.yorku.ca" target="_blank">
+  <a href="http://www.yorku.ca/" target="_blank">
   <img src="http://www.yorku.ca/yorkweb/demos/test-header/images/yorku-logo-rgb-240-122.jpg">
 </p>
 
