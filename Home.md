@@ -56,7 +56,6 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
 5. Follow the installation instruction that follow. Ensure the installation locations is set to: **C:\Program Files (x86)\YorkUIT\CLog-Beta\**. Otherwise there will be problems with saving and loading user settings.
 <p align="center">
    <img height="350" width="370" src="https://s3.amazonaws.com/jhansapps/docImages/Capture4.PNG">
-   <img height="100" width="100" src="http://www.clipartbest.com/cliparts/nTE/xEk/nTExEk5TA.jpeg">
    <img height="350" width="370" src="https://s3.amazonaws.com/jhansapps/docImages/Capture5.PNG">
 </p>
 
