@@ -1,9 +1,8 @@
 
 <p align="center">
   <a href="http://www.yorku.ca/" target="_blank"">
-  <img src="http://www.yorku.ca/yorkweb/demos/test-header/images/yorku-logo-rgb-240-122.jpg">
+  <img border="0" src="http://www.yorku.ca/yorkweb/demos/test-header/images/yorku-logo-rgb-240-122.jpg">
 </p>
-
 
 1. [What is CLog](#what)
 2. [How to Install CLog](#install)
