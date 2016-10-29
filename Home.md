@@ -76,6 +76,75 @@ The second option is to remove the application through **Control Panel\Programs\
 ## <a name="instructions"></a>Instructions (Step-by-Step)
 ***
 <br></br>
-## <a name="version"></a>Version Number
+## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
+**Version 0.2.9 - 10/26/16**
+* Added the day of the week and painted it in red, as well as a easier to read date to the head.
+* Implemented a better data merging feature that will find already existing crestron logouts and add notes that show up as "AV Shutdown" by the zone supervisors. Reducing redundant duplicates.
+* Tweak the case when there are 3 employees are working a shift for better work distribution.
+* Minor bug fixes and optimisations.
+<br></br>
+
+Version 0.2.8 - 10/17/16
+* A complete overhaul of the zoning feature. Re-worked the central points and the amount of boarder buildings in each zone. This was applies to the scenario when there are 2, 3, 4, and 5 employees selected to work on a given shift.
+* Change the detail window to show a little more information about what the application is doing. Added a red color to the time for easier readability.
+* Implemented a few more optimisations to the overall system.
+* Bug fixes.
+<br></br>
+
+Version 0.2.7 - 10/03/16
+* Minor bug fix that would cause the system to not read the CLO file correctly.
+* Removed MC from being reached by the south zoned area.
+<br></br>
+
+Version 0.2.6 - 10/03/16
+* Updated all the Messages Box UI’s to the Metro UI.
+* Changed all windows theme to Red, White, and black.
+* Fine-tuned the task-ranking system to calculate the tasks correctly and fixed a bug that would cause the task rank to be calculated incorrectly.
+* Implemented a log window that displays what is going on in the back ground accompanied with time stamps.
+* Implemented a “Save Settings” check box that allows the user to save the current set parameters for future use. Settings are saved locally so the setting set by one user will not change other users settings.
+* Minor optimisations and a few bug fixes.
+<br></br>
+
+Version 0.2.5 - 09/19/16
+* Added more detail on the initial popup message about when the Zone Super logs were last modified. In the format of Day, Month, Year - Time.
+* Fixed a bug that would cause one instance of Excel to not terminate correctly.
+* Minor bug fixes and slight optimisations.
+<br></br>
+
+Version 0.2.4 - 09/12/16
+* More bug fixes and optimisations
+* Enabled editing of the start and end time of a shift during the log viewing stage
+<br></br>
+
+Version 0.2.3 - 09/09/16
+* More bug fixes
+* Added required text if the demo has no instructions
+* Added logout/closing instructions to R N102
+* Added version indicator in the settings frame.
+<br></br>
+
+Version 0.2.2 - 09/08/16
+* Fixed a major bug that would cause the program to crash if 4 or more employees were selected to work a shift.
+<br></br>
+
+Version 0.2.1 -  09/02/16
+* Implemented a permanent fix when when the clo file is not formatted correctly
+* Minor bug fixes and optimizations.
+<br></br>
+
+Version 0.1.3 - 08/19/16
+* Added a previous button during the log viewer stage so the user can return
+* and change the name of the employee who was assigned to a specific log.
+* UI improvements so that the application accounts for different resolutions and a modern look and feel.(Still experimental)
+* The print dialog now shows up once.
+* All the logs show up and on point now with no delay in between.
+* Minor bug fixes and optimizations to make the program run with less memory.
+<br></br>
+
+Version 0.1.1 - 08/12/16
+*  An installer was developed for the CLog.exe application
+*  A print dialog will now show up before the print preview so the user can choose a printer to print from.
+*  Removed the “CLO generator” tab
+*  Minor bug fixes and optimizations
 <br></br>
