@@ -11,7 +11,7 @@
 5. [Instructions (Step-by-Step)](#instructions)
 6. [Version Numbers](#version)
 
-### <a name="what"></a>What is CLog
+## <a name="what"></a>What is CLog
 ***
 CLog is a C#.NET application that was designed and implemented to solve a problem in regards to part-time staff Classroom Operations logs. This application searches a specified directory on the York UIT share drive, reads the files into memory, searches, sorts and generates part-time staff logs for a Classroom Operations shift. <br></br>
 <br></br>
@@ -19,7 +19,7 @@ This software is intended to work on the York UIT machines and by accounts with 
 <br></br>
 If you have any comments/questions/concerns please feel free to [contact me](mailto:jhanperera@live.com).
 
-### <a name="requirements"></a>Requirements and Dependencies
+## <a name="requirements"></a>Requirements and Dependencies
 ***
 Listed bellow are the minimum requirements for this application to run. **PLEASE NOTE: The machine this application is installed on must have MS Office or at least MS Excel installed**
 <br></br>
@@ -34,7 +34,7 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
 
 <br></br>
 
-### <a name="install"></a>How to Install CLog
+## <a name="install"></a>How to Install CLog
 ***
 1. Click on the download button bellow and save the install zip anywhere on your computer.
 <p align="center">
@@ -63,13 +63,19 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
    <img src="https://s3.amazonaws.com/jhansapps/docImages/Capture6.PNG">
 </p>
 
-### <a name="uninstall"></a>How to Uninstall CLog
+## <a name="uninstall"></a>How to Uninstall CLog
 ***
-<br></br>
+During the installation process something might go wrong that causes a corruption in the config files or the exe file. If the application is not running correctly then the best option is to do a clean re install of the application. A re-download might also be needed to ensure that no corruption occurs while all the binary files are being downloaded over the internet.
 
-### <a name="instructions"></a>Instructions (Step-by-Step)
+### Option 1) <br></br>
+The first option is to run the **CLogSetup.msi** again and chose to uninstall option to remove all the binary files and config files. 
+<br></br>
+### Option 2) <br></br>
+The second option is to remove the application through **Control Panel\Programs\Programs and Features**. The application is named **CLog-Beta** with the Publisher being **YorkUIT**. Right click **CLog-Beta** and select **Uninstall**. An installation wizard will then prompt you on how to uninstall the application.
+
+## <a name="instructions"></a>Instructions (Step-by-Step)
 ***
 <br></br>
-### <a name="version"></a>Version Number
+## <a name="version"></a>Version Number
 ***
 <br></br>
