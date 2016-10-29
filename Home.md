@@ -55,15 +55,14 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
 
 5. Follow the installation instruction that follow. Ensure the installation locations is set to: **C:\Program Files (x86)\YorkUIT\CLog-Beta\**. Otherwise there will be problems with saving and loading user settings.
 <p align="center">
-   <img height="350" width="370" src="https://s3.amazonaws.com/jhansapps/docImages/Capture4.PNG">
-   <img height="350" width="370" src="https://s3.amazonaws.com/jhansapps/docImages/Capture5.PNG">
+   <img src="https://s3.amazonaws.com/jhansapps/docImages/Capture5.PNG">
 </p>
 
 6. Once completed you should have a desktop icon and a start mean icon to launch the application. Users can run the application as a normal user or as an administrator if need be. 
 <p align="center">
    <img src="https://s3.amazonaws.com/jhansapps/docImages/Capture6.PNG">
 </p>
-<br></br>
+
 ### <a name="uninstall"></a>How to Uninstall CLog
 ***
 <br></br>
