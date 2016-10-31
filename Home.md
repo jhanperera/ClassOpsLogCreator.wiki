@@ -78,7 +78,14 @@ The second option is to remove the application through **Control Panel\Programs\
 <br></br>
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
-**Version 0.2.9 - 10/26/16**
+
+**Version 0.2.10 – 10/31/16**
+* Moves the day of the week to the right side of the header. 
+* Improved the task ranking for the case with 3 employees on a given shift. 
+* Bug fixes
+<br></br>
+
+Version 0.2.9 - 10/26/16
 * Added the day of the week and painted it in red, as well as a easier to read date to the head.
 * Implemented a better data merging feature that will find already existing crestron logouts and add notes that show up as "AV Shutdown" by the zone supervisors. Reducing redundant duplicates.
 * Tweak the case when there are 3 employees are working a shift for better work distribution.
