@@ -75,6 +75,12 @@ The second option is to remove the application through **Control Panel\Programs\
 
 ## <a name="instructions"></a>Instructions (Step-by-Step)
 ***
+**NOTE: Before running this application make sure you are able to access the H: drive from your machine. If unable to access this drive please contact your manager to provide instructions on how to get access to this drive.**
+
+1. Launch the application by double clicking the **CLog** icon from your desktop or from your start mean.
+<br></br>
+
+
 <br></br>
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
