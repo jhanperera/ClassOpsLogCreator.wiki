@@ -38,7 +38,7 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
 ***
 1. Click on the download button bellow and save the install zip anywhere on your computer.
 <p align="center">
-  <a href="https://s3.amazonaws.com/jhansapps/CLog-Beta_v0.2.10_Setup.zip" target="_blank">
+  <a href="https://s3.amazonaws.com/jhansapps/CLog-Beta_v0.2.11_Setup.zip" target="_blank">
   <img src="http://diylogodesigns.com/blog/wp-content/uploads/2016/04/download-button.png">
 </p>
 2. Unzip the _CLog-Beta_vX.X.X_Setup.zip_ file anywhere on your computer. This can be done by right-clicking the zip file and selecting **Extract All...**. Follow the prompts and save the output folder anywhere on your computer. 
@@ -85,7 +85,16 @@ The second option is to remove the application through **Control Panel\Programs\
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
 
-**Version 0.2.10 – 10/31/16**
+**Version 0.2.11 - 11/14/16**
+* Classroom operations statistics have now been implemented. 
+* Once a week, once a month and once a year statistics will be auto generated and sent to csmanagers@yorku.ca
+* A copy is saved in a hidden folder at : H:\CS\SHARE-PT\CLASSOPS\Statistics
+* Users can manually generate statistics as well via the settings panel. Generated statistics end up in the folder mentioned above. 
+* Improved the look of the date of the output log, shortened the day to only show 3 characters instead of the whole day. 
+* Optimizations were applied to speed up the searching and sorting of the data. 
+* Minor bug fixes. 
+
+Version 0.2.10 – 10/31/16
 * Moves the day of the week to the right side of the header. 
 * Improved the task ranking for the case with 3 employees on a given shift. 
 * Bug fixes
