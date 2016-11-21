@@ -84,10 +84,20 @@ The second option is to remove the application through **Control Panel\Programs\
 <br></br>
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
+**Version 1.0.0 - 11/21/16**
+* Full release of the CLog application for York UIT
+* 2 Versions are now available. A standard version that will be distributed via the csstaff webpage and the link above. A Admin version that will be given to a select number of people. 
+* Standard version has no new features. Will work the same as of version 0.2.11
+* Admin version allows editing of the back end database. This includes: 
+    * Changing building names
+    * Adding new employee name
+    * Deleting new employee names
+* Optimizations across the whole application.
 
-**Version 0.2.11 - 11/14/16**
+
+Version 0.2.11 - 11/14/16
 * Classroom operations statistics have now been implemented. 
-* Once a week, once a month and once a year statistics will be auto generated and sent to csmanagers@yorku.ca
+* Once a week, once a month and once a year statistics will be auto generated and sent to masyb@yorku.ca
 * A copy is saved in a hidden folder at : H:\CS\SHARE-PT\CLASSOPS\Statistics
 * Users can manually generate statistics as well via the settings panel. Generated statistics end up in the folder mentioned above. 
 * Improved the look of the date of the output log, shortened the day to only show 3 characters instead of the whole day. 
