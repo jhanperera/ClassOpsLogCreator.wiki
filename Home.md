@@ -78,8 +78,22 @@ The second option is to remove the application through **Control Panel\Programs\
 **NOTE: Before running this application make sure you are able to access the H: drive from your machine. If unable to access this drive please contact your manager to provide instructions on how to get access to this drive.**
 
 1. Launch the application by double clicking the **CLog** icon from your desktop or from your start mean.
-<br></br>
 
+2. A blue message will appear informing you the last time the zone supervisor logs were modified. Ensure that they are up-to date and ready to be processed. Click **Ok** to continue. 
+
+3. The main window will now appear. At this point you are prompted to provide a start time, end time and the number of employees working that shift. 
+
+4. (Optional) You can click the **+** button to add another shift with the same perimeters. 
+
+5. When ready click **Create Logs** for the application to begin processing your request. 
+
+6. After a few moments, a **Log Viewer** will display the logs that have been generated. Assign a employee name to each log. 
+
+7. When ready click **Next** to continue to the next log. 
+
+8. After all logs have a employee name click **Print**, at this point a print dialog will appear. Select the printer you wish to send the print job to. 
+
+9. A Print Preview will appear. At this point click **Print** to print the log for distribution. 
 
 <br></br>
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
