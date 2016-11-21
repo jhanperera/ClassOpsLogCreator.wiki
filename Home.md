@@ -105,7 +105,7 @@ The second option is to remove the application through **Control Panel\Programs\
 * Admin version allows editing of the back end database. This includes: 
     * Changing building names
     * Adding new employee name
-    * Deleting new employee names
+    * Deleting employee names
 * Optimizations across the whole application.
 
 
