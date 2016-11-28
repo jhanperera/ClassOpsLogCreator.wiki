@@ -38,7 +38,7 @@ Listed bellow are the minimum requirements for this application to run. **PLEASE
 ***
 1. Click on the download button bellow and save the install zip anywhere on your computer.
 <p align="center">
-  <a href="https://s3.amazonaws.com/jhansapps/CLog-v1.0.0_Setup.zip" target="_blank">
+  <a href="https://s3.amazonaws.com/jhansapps/CLog-v1.1.0_Setup.zip" target="_blank">
   <img src="http://diylogodesigns.com/blog/wp-content/uploads/2016/04/download-button.png">
 </p>
 2. Unzip the _CLog-Beta_vX.X.X_Setup.zip_ file anywhere on your computer. This can be done by right-clicking the zip file and selecting **Extract All...**. Follow the prompts and save the output folder anywhere on your computer. 
@@ -98,7 +98,14 @@ The second option is to remove the application through **Control Panel\Programs\
 <br></br>
 ## <a name="version"></a>Version Number & Patch Notes (Bold version is the current version)
 ***
-**Version 1.0.0 - 11/21/16**
+
+**Version 1.1.0 - 11/28/16**
+* R25 Scanner implementation complete. 
+* This module allows the application to parse the R25 email and construct the Crestron logout information with no human intervention. 
+* Implemented a way to retrieve user settings from previous version. Now the user does not need to input all their settings again when a new version is released. The application will automatically update from a previous version. If no previous version was installed then the application will use default settings. 
+
+
+Version 1.0.0 - 11/21/16
 * Full release of the CLog application for York UIT
 * 2 Versions are now available. A standard version that will be distributed via the csstaff webpage and the link above. A Admin version that will be given to a select number of people. 
 * Standard version has no new features. Will work the same as of version 0.2.11
